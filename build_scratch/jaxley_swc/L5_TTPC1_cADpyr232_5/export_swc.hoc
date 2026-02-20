@@ -1,0 +1,14 @@
+load_file("import3d.hoc")
+load_file("nrngui.hoc")   // safest, loads everything
+
+
+load_file("/global/homes/h/hitesh/build_scratch/jaxley_swc/L5_TTPC1_cADpyr232_5/template.hoc")   // your cell template
+
+objref cell
+cell = new cADpyr232_L5_TTPC1_b6836fcf6f(1)
+
+objref exporter
+exporter = new Import3d_SWC_write()
+
+exporter.input(cell)
+exporter.write("/global/homes/h/hitesh/build_scratch/jaxley_swc/cell_test.swc")

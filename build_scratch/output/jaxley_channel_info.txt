@@ -1,0 +1,24 @@
+============================================================
+JAXLEY MODEL CHANNEL INFORMATION
+============================================================
+
+Model: jx.Cell
+Branches: 489
+Compartments: 23
+
+CHANNELS FOUND:
+
+TOTAL CHANNELS: 0
+
+ALL CHANNEL PARAMETERS:
+  - apical
+  - axon
+  - basal
+  - resistive_load_in
+  - resistive_load_out
+  - soma
+
+TOTAL PARAMETERS: 6
+
+
+============================================================

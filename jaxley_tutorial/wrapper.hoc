@@ -1,0 +1,8 @@
+load_file("import3d.hoc")
+
+objref nl, cell
+
+nl = new Import3d_Neurolucida3()
+nl.input("/global/homes/h/hitesh/jaxley_tutorial/morph_only/morphology/dend-C060114A2_axon-C060109A2.asc")
+
+nl.instantiate(0)  // argument 0 = do not attach to any template
